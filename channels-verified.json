@@ -25,7 +25,7 @@
     "name": "VTV3",
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/vtv3.png",
     "streamUrls": [
-      "https://vips-livecdn.fptplay.net/live/media/vtv3/live247-hls-avc/index.m3u8",
+      "http://125hvt.ddns.net:21585/vtv3/playlist.m3u8",
       "https://dethich.pw/vtv3/index.m3u8"
     ],
     "group": "Khác"
@@ -250,6 +250,7 @@
     "name": "CNN",
     "logoUrl": "",
     "streamUrls": [
+      "http://212.5.144.156:8080/cnn/index.m3u8",
       "https://tvsen6.aynaott.com/cnn/index.m3u8",
       "https://p13.usnlive.com/stream/cnn.m3u8"
     ],
@@ -297,8 +298,8 @@
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/dong_nai_tv1.png",
     "streamUrls": [
       "http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8",
-      "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8",
       "https://freem3u.xyz/api/live/play.m3u8?vid=53",
+      "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8",
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8"
     ],
     "group": "news"
@@ -523,6 +524,15 @@
       "https://freem3u.xyz/api/live/play.m3u8?vid=182"
     ],
     "group": "entertainment"
+  },
+  {
+    "id": "on-golf",
+    "name": "ON GOLF",
+    "logoUrl": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Golf.png",
+    "streamUrls": [
+      "https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel"
+    ],
+    "group": "sports"
   },
   {
     "id": "on-info-tv",
@@ -870,6 +880,15 @@
       "https://dethich.pw/thvl5/index.m3u8"
     ],
     "group": "culture"
+  },
+  {
+    "id": "ttv",
+    "name": "TTV",
+    "logoUrl": "",
+    "streamUrls": [
+      "http://91.226.96.110:5555/TTV/index.m3u8"
+    ],
+    "group": "Khác"
   },
   {
     "id": "tvb-vietnam",

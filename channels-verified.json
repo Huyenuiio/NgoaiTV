@@ -204,7 +204,8 @@
     "name": "CAN THO TV",
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/can_tho_tv.png",
     "streamUrls": [
-      "https://live.canthotv.vn/live/tv/chunklist.m3u8"
+      "https://live.canthotv.vn/live/tv/chunklist.m3u8",
+      "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct1/v0/playlist.m3u8"
     ],
     "group": "general"
   },
@@ -213,7 +214,8 @@
     "name": "CAN THO TV2",
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/can_tho_tv2.png",
     "streamUrls": [
-      "https://live.canthotv.vn/cs2/live.stream/playlist.m3u8"
+      "https://live.canthotv.vn/cs2/live.stream/playlist.m3u8",
+      "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct2/v0/playlist.m3u8"
     ],
     "group": "science"
   },
@@ -222,7 +224,8 @@
     "name": "CAN THO TV3",
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/can_tho_tv3.png",
     "streamUrls": [
-      "https://live.canthotv.vn/cs3/tv/chunklist.m3u8"
+      "https://live.canthotv.vn/cs3/tv/chunklist.m3u8",
+      "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8"
     ],
     "group": "Khác"
   },
@@ -298,9 +301,9 @@
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/dong_nai_tv1.png",
     "streamUrls": [
       "http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8",
-      "https://freem3u.xyz/api/live/play.m3u8?vid=53",
       "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8",
-      "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8"
+      "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=53"
     ],
     "group": "news"
   },
@@ -319,7 +322,8 @@
     "name": "DONG THAP TV",
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/dong_thap_tv.png",
     "streamUrls": [
-      "https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8"
+      "https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8",
+      "https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/chunklist.m3u8"
     ],
     "group": "general"
   },
@@ -338,6 +342,15 @@
     "logoUrl": "https://i.imgur.com/oUSJX0X.png",
     "streamUrls": [
       "http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8"
+    ],
+    "group": "general"
+  },
+  {
+    "id": "ha-giang-tv",
+    "name": "HA GIANG TV",
+    "logoUrl": "https://i.imgur.com/zXqjjUf.png",
+    "streamUrls": [
+      "https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8"
     ],
     "group": "general"
   },
@@ -503,7 +516,8 @@
     "name": "ON BIBI",
     "logoUrl": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png",
     "streamUrls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=178"
+      "https://freem3u.xyz/api/live/play.m3u8?vid=178",
+      "http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS"
     ],
     "group": "kids"
   },

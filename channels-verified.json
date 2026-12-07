@@ -166,8 +166,8 @@
     "name": "AN NINH TV",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Logoantv.png",
     "streamUrls": [
-      "https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8",
-      "https://freem3u.xyz/api/live/play.m3u8?vid=20"
+      "https://freem3u.xyz/api/live/play.m3u8?vid=20",
+      "https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8"
     ],
     "group": "Khác"
   },
@@ -427,6 +427,15 @@
     "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/HTV5_Bchannel.png",
     "streamUrls": [
       "https://freem3u.xyz/api/live/play.m3u8?vid=151"
+    ],
+    "group": "culture"
+  },
+  {
+    "id": "htvc-pure-vietnamese",
+    "name": "HTVC PURE VIETNAMESE",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/vi/8/8c/HTVC_thuanviet.png",
+    "streamUrls": [
+      "https://freem3u.xyz/api/live/play.m3u8?vid=13"
     ],
     "group": "culture"
   },
@@ -980,5 +989,14 @@
       "https://dethich.pw/vtv6/index.m3u8"
     ],
     "group": "sports"
+  },
+  {
+    "id": "you-tv",
+    "name": "YOU TV",
+    "logoUrl": "https://i.imgur.com/H8is0Qt.png",
+    "streamUrls": [
+      "https://freem3u.xyz/api/live/play.m3u8?vid=31"
+    ],
+    "group": "family"
   }
 ]

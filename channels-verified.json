@@ -166,8 +166,8 @@
     "name": "AN NINH TV",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Logoantv.png",
     "streamUrls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=20",
-      "https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8"
+      "https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=20"
     ],
     "group": "Khác"
   },
@@ -302,9 +302,9 @@
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/dong_nai_tv1.png",
     "streamUrls": [
       "http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8",
-      "https://freem3u.xyz/api/live/play.m3u8?vid=53",
       "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8",
-      "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8"
+      "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=53"
     ],
     "group": "news"
   },
@@ -447,6 +447,15 @@
       "https://freem3u.xyz/api/live/play.m3u8?vid=13"
     ],
     "group": "culture"
+  },
+  {
+    "id": "htvc-travel-and-life",
+    "name": "HTVC TRAVEL AND LIFE",
+    "logoUrl": "https://i.ibb.co/wrLsstBH/IMG-2901.jpg",
+    "streamUrls": [
+      "https://freem3u.xyz/api/live/play.m3u8?vid=133"
+    ],
+    "group": "travel"
   },
   {
     "id": "khanh-hoa-tv",

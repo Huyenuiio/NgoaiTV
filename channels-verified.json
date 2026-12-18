@@ -157,7 +157,6 @@
     "logoUrl": "",
     "streamUrls": [
       "http://170.83.16.50/AXN/index.m3u8",
-      "https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8",
       "http://170.83.49.66:8083/AXNHD/index.m3u8"
     ],
     "group": "movies"
@@ -236,13 +235,15 @@
     "streamUrls": [
       "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8"
     ],
-    "group": "movies"
+    "group": "movies",
+    "authDeadStrikes": 1
   },
   {
     "id": "cnn",
     "name": "CNN",
     "logoUrl": "",
     "streamUrls": [
+      "http://212.5.144.156:8080/cnn/index.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8",
       "https://p13.usnlive.com/stream/cnn.m3u8",
       "https://tvsen6.aynaott.com/cnn/index.m3u8"
@@ -291,9 +292,9 @@
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/dong_nai_tv1.png",
     "streamUrls": [
       "http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8",
-      "https://freem3u.xyz/api/live/play.m3u8?vid=53",
       "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8",
-      "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8"
+      "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=53"
     ],
     "group": "news"
   },
@@ -378,7 +379,8 @@
     "streamUrls": [
       "https://streaming.sattvgo.com.br/HBO/playlist.m3u8"
     ],
-    "group": "movies"
+    "group": "movies",
+    "authDeadStrikes": 1
   },
   {
     "id": "htv-key",

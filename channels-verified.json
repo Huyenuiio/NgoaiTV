@@ -156,8 +156,7 @@
     "name": "AXN",
     "logoUrl": "",
     "streamUrls": [
-      "http://170.83.16.50/AXN/index.m3u8",
-      "http://170.83.49.66:8083/AXNHD/index.m3u8"
+      "http://170.83.16.50/AXN/index.m3u8"
     ],
     "group": "movies"
   },
@@ -229,22 +228,12 @@
     "group": "movies"
   },
   {
-    "id": "cinemax",
-    "name": "CINEMAX",
-    "logoUrl": "",
-    "streamUrls": [
-      "https://streaming.sattvgo.com.br/CINEMAX/playlist.m3u8"
-    ],
-    "group": "movies",
-    "authDeadStrikes": 1
-  },
-  {
     "id": "cnn",
     "name": "CNN",
     "logoUrl": "",
     "streamUrls": [
-      "http://212.5.144.156:8080/cnn/index.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8",
+      "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_3_1928000.m3u8",
       "https://p13.usnlive.com/stream/cnn.m3u8",
       "https://tvsen6.aynaott.com/cnn/index.m3u8"
     ],
@@ -371,16 +360,6 @@
       "https://cloudstreamhntv.tek4tv.vn/live/smil:HN2.smil/playlist.m3u8"
     ],
     "group": "general"
-  },
-  {
-    "id": "hbo",
-    "name": "HBO",
-    "logoUrl": "",
-    "streamUrls": [
-      "https://streaming.sattvgo.com.br/HBO/playlist.m3u8"
-    ],
-    "group": "movies",
-    "authDeadStrikes": 1
   },
   {
     "id": "htv-key",

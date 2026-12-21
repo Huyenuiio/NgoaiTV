@@ -476,7 +476,7 @@
   {
     "id": "lao-cai-tv",
     "name": "LAO CAI TV",
-    "logoUrl": "",
+    "logoUrl": "https://i.imgur.com/TLvrDHa.png",
     "streamUrls": [
       "https://live.baolaocai.vn/channel2/stream.m3u8"
     ],
@@ -505,8 +505,8 @@
     "name": "NGHE AN TV",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Logo_NTV_Ngh%E1%BB%87_An_HD_2018.png",
     "streamUrls": [
-      "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8",
-      "https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8"
+      "https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8",
+      "https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8"
     ],
     "group": "general"
   },
@@ -707,7 +707,7 @@
   {
     "id": "quang-ngai-tv",
     "name": "QUANG NGAI TV",
-    "logoUrl": "",
+    "logoUrl": "https://i.imgur.com/QckiN3H.png",
     "streamUrls": [
       "https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8"
     ],

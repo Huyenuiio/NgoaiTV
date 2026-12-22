@@ -65,8 +65,8 @@
     "name": "HTV7",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Logo_HTV7.svg/250px-Logo_HTV7.svg.png",
     "streamUrls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=193",
       "https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=193",
       "https://dethich.pw/htv7/index.m3u8"
     ],
     "group": "general"
@@ -232,7 +232,6 @@
     "name": "CNN",
     "logoUrl": "",
     "streamUrls": [
-      "http://212.5.144.156:8080/cnn/index.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_3_1928000.m3u8",
       "https://p13.usnlive.com/stream/cnn.m3u8",
@@ -282,9 +281,9 @@
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/dong_nai_tv1.png",
     "streamUrls": [
       "http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8",
-      "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8",
       "https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8",
-      "https://freem3u.xyz/api/live/play.m3u8?vid=53"
+      "https://freem3u.xyz/api/live/play.m3u8?vid=53",
+      "https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8"
     ],
     "group": "news"
   },
@@ -524,8 +523,8 @@
     "name": "ON BIBI",
     "logoUrl": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/VTVCab8%20-%20ON%20BiBi.png",
     "streamUrls": [
-      "https://freem3u.xyz/api/live/play.m3u8?vid=178",
-      "http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS"
+      "http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS",
+      "https://freem3u.xyz/api/live/play.m3u8?vid=178"
     ],
     "group": "kids"
   },

@@ -318,6 +318,15 @@
     "group": "Khác"
   },
   {
+    "id": "dtv",
+    "name": "DTV",
+    "logoUrl": "",
+    "streamUrls": [
+      "https://streaming.onnethn.com/DTV/index.m3u8"
+    ],
+    "group": "general"
+  },
+  {
     "id": "gia-lai-tv",
     "name": "GIA LAI TV",
     "logoUrl": "https://i.imgur.com/oUSJX0X.png",
@@ -552,7 +561,7 @@
     "name": "ON GOLF",
     "logoUrl": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Golf.png",
     "streamUrls": [
-      "https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel"
+      "https://vmttv.dpdns.org/tv360?id=vtvcab-23-golf-channel"
     ],
     "group": "sports"
   },

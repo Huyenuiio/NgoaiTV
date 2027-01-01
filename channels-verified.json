@@ -5,8 +5,7 @@
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/vtv1.png",
     "streamUrls": [
       "https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8",
-      "https://livesct.vtvprime.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd",
-      "https://dethich.pw/vtv1/index.m3u8"
+      "https://livesct.vtvprime.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd"
     ],
     "group": "Khác"
   },
@@ -15,8 +14,7 @@
     "name": "VTV4",
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/vtv4.png",
     "streamUrls": [
-      "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8",
-      "https://dethich.pw/vtv4/index.m3u8"
+      "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8"
     ],
     "group": "Khác"
   },
@@ -35,8 +33,7 @@
     "name": "VTV7",
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/vtv7.png",
     "streamUrls": [
-      "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8",
-      "https://dethich.pw/vtv7/index.m3u8"
+      "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8"
     ],
     "group": "Khác"
   },
@@ -45,8 +42,7 @@
     "name": "VTV8",
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/vtv8.png",
     "streamUrls": [
-      "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8",
-      "https://dethich.pw/vtv8/index.m3u8"
+      "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8"
     ],
     "group": "Khác"
   },
@@ -55,8 +51,7 @@
     "name": "VTV9",
     "logoUrl": "https://raw.githubusercontent.com/Huyenuiio/NgoaiTV/main/assets/logos/vtv9.png",
     "streamUrls": [
-      "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8",
-      "https://dethich.pw/vtv9/index.m3u8"
+      "https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8"
     ],
     "group": "Khác"
   },
@@ -65,8 +60,7 @@
     "name": "HTV7",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Logo_HTV7.svg/250px-Logo_HTV7.svg.png",
     "streamUrls": [
-      "https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8",
-      "https://dethich.pw/htv7/index.m3u8"
+      "https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8"
     ],
     "group": "general"
   },
@@ -230,6 +224,7 @@
     "name": "CNN",
     "logoUrl": "",
     "streamUrls": [
+      "http://212.5.144.156:8080/cnn/index.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8",
       "https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_3_1928000.m3u8",
       "https://p13.usnlive.com/stream/cnn.m3u8",
@@ -693,8 +688,8 @@
     "name": "QPVN",
     "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/QPVN_channel_logo.png",
     "streamUrls": [
-      "https://qpvn.vn/live/qpvn/master.m3u8",
-      "https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8"
+      "https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8",
+      "https://qpvn.vn/live/qpvn/master.m3u8"
     ],
     "group": "Khác"
   },
@@ -892,7 +887,7 @@
     "name": "TN",
     "logoUrl": "",
     "streamUrls": [
-      "http://158.172.155.130:8000/play/a0dp/index.m3u8"
+      "https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8"
     ],
     "group": "news"
   },
